@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presença dos Negros no Nordeste Brasileiro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image: 
+                linear-gradient(rgba(255, 215, 0, 0.3), rgba(0, 191, 255, 0.3)), 
+                url('https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #333;
+            animation: fadeIn 2s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        header {
+            background: linear-gradient(45deg, #FFD700, #00BFFF, #FF4500);
+            padding: 30px;
+            text-align: center;
+            border-bottom: 5px solid #32CD32;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            animation: slideDown 1s ease-out;
+        }
+        @keyframes slideDown {
+            from { transform: translateY(-50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        h1 {
+            margin: 0;
+            font-size: 3em;
+            font-family: 'Dancing Script', cursive;
+            color: #FFF;
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.7);
+            animation: bounce 2s infinite alternate;
+        }
+        @keyframes bounce {
+            from { transform: translateY(0); }
+            to { transform: translateY(-10px); }
+        }
+        header p {
+            font-size: 1.2em;
+            color: #FFF;
+            margin-top: 10px;
+        }
+        section {
+            margin: 20px;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.95);
+            color: #333;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+            border: 3px solid #FFD700;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        section:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+        }
+        h2 {
+            color: #FF4500;
+            font-family: 'Dancing Script', cursive;
+            text-align: center;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+        .poema {
+            margin-bottom: 30px;
+            padding: 15px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-left: 8px solid #00BFFF;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+            transition: background-color 0.3s ease;
+            text-align: center;
+        }
+        .poema:hover {
+            background-color: rgba(255, 215, 0, 0.1);
+        }
+        .poema h3 {
+            color: #32CD32;
+            font-family: 'Dancing Script', cursive;
+        }
+        iframe {
+            display: block;
+            margin: 15px auto 0;
+            width: 80%;
+            height: 315px;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: linear-gradient(45deg, #FF4500, #FFD700);
+            color: #FFF;
+            font-weight: bold;
+            animation: pulse 3s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+        /* Estrelas decorativas */
+        .star {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: #FFD700;
+            clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 
+                              50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+            animation: float 4s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        .star:nth-child(1) { top: 10%; left: 10%; animation-delay: 0s; }
+        .star:nth-child(2) { top: 20%; right: 15%; animation-delay: 1s; }
+        .star:nth-child(3) { top: 50%; left: 20%; animation-delay: 2s; }
+        .star:nth-child(4) { top: 70%; right: 10%; animation-delay: 3s; }
+    </style>
+</head>
+<body>
+    <!-- Música de fundo -->
+    <audio autoplay loop>
+        <source src="https://www.soundjay.com/misc/sounds/bell-ringing-05.wav" type="audio/wav">
+        Seu navegador não suporta o elemento de áudio.
+    </audio>
+
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+
+    <header>
+        <h1>Presença dos Negros no Nordeste Brasileiro</h1>
+        <p>Uma jornada através da história, cultura e literatura afro-brasileira no Nordeste.</p>
+    </header>
+
+    <section id="introducao">
+        <h2>Introdução</h2>
+        <p>A presença dos negros no Nordeste brasileiro é profunda e rica, moldando a cultura, a música, a literatura e a identidade regional. Desde a escravidão até os movimentos de resistência e afirmação cultural, os afrodescendentes contribuíram significativamente para o Nordeste, com figuras como Abdias Nascimento, Jorge de Lima e outros escritores que exploraram temas de identidade, resistência e herança africana.</p>
+    </section>
+
+    <section id="poemas">
+        <h2>Coletânea de Poemas Afro-Nordestino</h2>
+
+        <div class="poema">
+            <h3>Futuro Cidadão - José Craveira</h3>
+            <p>Poema do futuro cidadão <br>
+                Vim de qualquer parte<br>
+                de uma Nação que ainda não<br>
+                existe.<br>
+                Vim e estou aqui!<br>
+                Não nasci apenas eu<br>
+                nem tu nem outro...<br>
+                mas irmão.<br>
+                Mas<br>
+                tenho amor para dar às mãos-<br>
+                cheias.<br>
+                Amor do que sou<br>
+                e nada mais.<br>
+                E<br>
+                tenho no coração<br>
+                gritos que não são meus<br>
+                somente<br>
+                porque venho dum país que<br>
+                ainda não existe.<br>
+                Ah! Tenho meu amor à rodos<br>
+                para dar<br>
+                do que sou.<br>
+                Eu!<br>
+                Homem qualquer<br>
+                cidadão de uma nação que<br>
+                ainda não existe.</p>
+            <div class="video-container">
+            <iframe width="560" height="315"
+                src="https://www.youtube.com/watch?v=SM4158QxoXE"
+                title="Poema sobre a resistência negra"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+        </div>
+        </div>
+
+        <div class="poema">
+            <h3>Navio negreiro (parte) - Castro Alves</h3>
+            <p>‘Stamos em pleno mar... Doudo no espaço<br>
+                Brinca o luar – dourada borboleta;<br>
+                E as vagas após ele correm... cansam<br>
+                Como turba de infantes inquieta.<br>
+                ‘Stamos em pleno mar... Do firmamento<br>
+                Os astros saltam como espumas de ouro...<br>
+                O mar em troca acende as ardentias<br>
+                – Constelações do líquido tesouro...<br>
+                ‘Stamos em pleno mar... Dois infinitos<br>
+                Ali se estreitam num abraço insano,<br>
+                Azuis, dourados, plácidos, sublimes...<br>
+                Qual dos dois é o céu? Qual o oceano?...<br>
+                ‘Stamos em pleno mar... Abrindo as velas<br>
+                Ao quente arfar das virações marinhas,<br>
+                Veleiro brigue corre à flor dos mares,<br>
+                Como roçam na vaga as andorinhas...<br>
+                Donde vem? Onde vai? Das naus errantes<br>
+                Quem sabe o rumo se é tão grande o espaço?<br>
+                Neste saara os corcéis o pó levantam,<br>
+                Galopam, voam, mas não deixam traço.<br>
+                Bem feliz quem ali pode nest’hora<br>
+                Sentir deste painel a majestade!...<br>
+                Embaixo – o mar... em cima – o firmamento...<br>
+                E no mar e no céu – a imensidade!<br>
+                Oh! que doce harmonia traz-me a brisa!<br>
+                Que música suave ao longe soa!<br>
+                Meu Deus! Como é sublime um canto ardente <br>
+                Pelas vagas sem fim boiando à toa!</p>
+            <video controls width="60%">
+                <source src="Navio Negreiro.mp4" type="video/mp4">
+                Seu navegador não suporta o elemento de vídeo.
+            </video>
+        </div>
+    </section>
+
+    <footer>
+        2025 - Projeto Cultural Afro-Nordestino
+    </footer>
+</body>
+</html>
